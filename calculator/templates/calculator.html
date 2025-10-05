@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Базовая разметка HTML</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <div class="calculator">
+        <h2>Simlpe Calculator</h2>
+        <form>
+            <input type="number" name="num1" placeholder="First number" step="any" required>
+            <select name="operation">
+                <option value="add"> +(add) </option>
+                <option value="subtract"> -(Subtract) </option>
+                <option value="multiply"> *(Multiply) </option>
+                <option value="divide"> %(Divide) </option>
+            </select>
+            <input type="number" name="num2" placeholder="Second number" step="any" required>
+            <br>
+            <button type="submit">Calculate</button>
+        </form>
+    </div>
+    <img src="images.png">
+    <h2>
+        <nav>
+            <ul>
+                <li><a href="\calculator\templates/about.html">About the Developer</a></li>
+                <li><a href="\calculator\templates/Complain.html">Complaint</a></li>
+                <li><a href="\calculator\templates/Dollar.html">Dollar</a></li>
+            </ul>
+        </nav>
+    </h2> 
+</body>
+</html>

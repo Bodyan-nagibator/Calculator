@@ -1,0 +1,7 @@
+body {
+    font-family: Arial, sans-serif; /* Шрифт */
+    text-align: center; /* расположение текста по центру */
+    padding: 50px; /* отступы от левого бока на 50 пикселей*/
+    background: linear-gradient(to bottom, #FA8072, #FFA500); /* Градиент цветов на фоне */
+    min-height: 100vh; /* Полная высота */  
+}
